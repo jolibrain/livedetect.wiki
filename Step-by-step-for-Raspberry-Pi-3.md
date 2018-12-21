@@ -73,24 +73,9 @@ Your Pi is ready for the next step!
 
 # DeepDetect
 
-The easiest way to run DeepDetect on your Pi 3, is to use Docker, you'll need to install Docker as it is not built-in, follow the following steps.
+The easiest way to run DeepDetect on your Pi 3, is to use Docker, you'll need to install Docker as it is not built-in, they provide an automated installation script:
 
-Install the dependencies needed by Docker:
-
-- `sudo apt-get install apt-transport-https ca-certificates curl software-properties-common`
-
-Add Docker's official GPG key:
-
-- `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
-
-Set up the repository:
-
-- `sudo add-apt-repository "deb [arch=armhf] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
-
-Then update your system and install the docker package:
-
-- `sudo apt-get update`
-- `sudo apt-get install docker-ce`
+- `curl -fsSL get.docker.com -o get-docker.sh && sh get-docker.sh`
 
 Create the `docker` group and add your user:
 
