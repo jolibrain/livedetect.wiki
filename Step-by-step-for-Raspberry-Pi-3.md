@@ -29,6 +29,11 @@ Navigate to `5 Interfacing Options` then activate `SSH` and also `Camera` if you
 
 You can then navigate to `<Finish>` and go back to the shell.
 
+Activate the camera as a USB device:
+```
+sudo modprobe bcm2835-v4l2
+```
+
 Now, grab the Pi's IP address with the following command:
 
 - `ip a`
