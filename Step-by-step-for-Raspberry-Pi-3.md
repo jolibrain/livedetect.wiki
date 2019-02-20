@@ -105,7 +105,7 @@ The first thing to do is to install the dependency needed by LiveDetect:
 
 Then fetch LiveDetect build for Pi 3 and make it executable:
 
-- `wget "https://github.com/jolibrain/livedetect/releases/download/v1.0.0/livedetect-rpi3"`
+- `wget "https://github.com/jolibrain/livedetect/releases/download/v1.0.1/livedetect-rpi3"`
 - `chmod +x livedetect-rpi3`
 
 That's it! You have DeepDetect running on your Raspberry Pi and LiveDetect ready to be used! You can now jump to the [examples tab on the main README.](https://github.com/jolibrain/livedetect#examples)
