@@ -91,8 +91,8 @@ Log out and log back in so that your group membership is re-evaluated.
 
 Finally, start the DeepDetect container with only NCNN as back-end (well suited for running directly on a Raspberry Pi):
 
-- `docker pull beniz/deepdetect_ncnn_pi3`
-- `docker run -d -p 8080:8080 -v $HOME/models:/opt/models beniz/deepdetect_ncnn_pi3`
+- `docker pull jolibrain/deepdetect_ncnn_pi3`
+- `docker run -d -p 8080:8080 -v $HOME/models:/opt/models jolibrain/deepdetect_ncnn_pi3`
 
 This command will also map the `models` directory in your home directory (usually `/home/pi/`) in `/opt/models` directly in the container. If you want to use local deep learn models with this DeepDetect container, you can load them from here.
 
